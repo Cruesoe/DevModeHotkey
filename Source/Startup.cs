@@ -8,7 +8,7 @@ namespace DevModeHotkey
     {
         static Startup()
         {
-            new Harmony("cruesoe.devmodehotkey").PatchAll();
+            new Harmony("cruesoe.devmodehotkey").PatchAll(typeof(Startup).Assembly);
         }
     }
 }
